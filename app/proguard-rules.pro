@@ -1,0 +1,7 @@
+-keep class com.jcraft.jsch.** { *; }
+-keep class org.bouncycastle.** { *; }
+-keep class kotlinx.serialization.** { *; }
+-keepclassmembers class com.forgelab.ai.** { *; }
+-dontwarn org.slf4j.**
+-dontwarn org.ietf.jgss.**
+-dontwarn javax.naming.**
